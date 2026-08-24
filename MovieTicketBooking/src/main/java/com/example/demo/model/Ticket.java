@@ -19,6 +19,7 @@ public class Ticket {
     @NotBlank(message = "Customer name cannot be empty")
     private String customerName;
 
+   @NotBlank(message = "Seat number is required")
     private String seatNumber;
 
     @Positive(message = "Ticket price must be positive")
